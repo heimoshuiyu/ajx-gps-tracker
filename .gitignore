@@ -1,0 +1,5 @@
+# ignore session cache
+*.gps_session
+.ajx_gps_session
+.env
+__pycache__/
